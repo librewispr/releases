@@ -1,45 +1,60 @@
+<p align="center">
+  <img src="images/icon.svg" width="88" height="88" alt="">
+</p>
+
 <h1 align="center">Librewispr</h1>
 
 <p align="center">
-  <strong>Free, local speech-to-text for macOS.</strong><br>
-  Powered by Whisper, Parakeet & Granite AI models running 100% on Apple Silicon.
+  <strong>Free dictation for Mac.</strong><br>
+  Hold <kbd>⌥</kbd> <kbd>Space</kbd> and talk. Your words are transcribed on your Mac and typed into any app.
 </p>
 
 <p align="center">
-  <a href="https://github.com/librewispr/releases/releases/latest"><img src="https://img.shields.io/github/v/release/librewispr/releases?style=flat-square&color=8b5cf6&label=latest" alt="Latest release"></a>&nbsp;
-  <a href="https://github.com/librewispr/releases/releases/latest"><img src="https://img.shields.io/github/downloads/librewispr/releases/total?style=flat-square&color=06b6d4&label=downloads" alt="Downloads"></a>&nbsp;
-  <img src="https://img.shields.io/badge/platform-macOS%2014%2B-111?style=flat-square&color=334155" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/arch-Apple%20Silicon-111?style=flat-square&color=334155" alt="Apple Silicon">
+  <a href="https://github.com/librewispr/releases/releases/latest"><img src="https://img.shields.io/github/v/release/librewispr/releases?style=flat-square&color=8b5cf6&label=latest" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-334155?style=flat-square" alt="macOS 14 or later">
+  <img src="https://img.shields.io/badge/Apple-silicon-334155?style=flat-square" alt="Apple silicon">
 </p>
 
 <p align="center">
-  <a href="https://www.librewispr.app">Website</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/librewispr/releases/releases/latest">Download</a>
+  <a href="https://github.com/librewispr/releases/releases/latest"><strong>Download</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://librewispr.app">Website</a>
 </p>
 
----
-
-## What is Librewispr?
-
-Librewispr turns your voice into text using state-of-the-art AI models running **entirely on your Mac**. No cloud, no subscription, no account required. Your audio never leaves your machine.
+<p align="center">
+  <img src="images/demo.gif" width="560" alt="The recording pill follows a voice saying &quot;the meeting is at two pm&quot;, and the text typed is &quot;The meeting is at 2:00 PM.&quot;">
+</p>
 
 ## Features
 
-| | |
-|---|---|
-| **100% Local Processing** | Every word is transcribed on-device. No internet needed. |
-| **Multiple AI Models** | Whisper (OpenAI), Parakeet (Nvidia), Granite (IBM) with Metal & CoreML acceleration. |
-| **Instant Text Injection** | Press a shortcut, speak, and text appears at your cursor. Works in any app. |
-| **AI Text Cleanup** | Local or external LLMs refine your transcription — fix grammar, remove filler words. |
-| **Multilingual** | Supports multiple languages. |
-| **Custom Dictionary** | Add word replacements for jargon, names, and abbreviations. |
-| **Transcription History** | Every transcription is saved and searchable. |
-| **No Account Required** | Download and start dictating in under two minutes. |
+- **Recording:** hold the shortcut while you talk, or press once to start and again to stop.
+- **Formatting:** "fifty dollars" becomes $50.00. Also dates, times, lists and emails, in English, Portuguese, French, Spanish and Italian. Filler words are removed.
+- **Vocabulary:** add names and jargon, with the mistakes to correct.
+- **History:** replay or copy the last 30 days of dictations.
+- **AI cleanup:** off by default. Works with ChatGPT, Claude, Gemini, Groq, OpenRouter or a local model.
+
+## Privacy
+
+Your audio never leaves your Mac. No account, no telemetry.
+
+The app goes online to download models and check for updates. If you turn on AI cleanup, the transcribed text, your vocabulary and the name of the app you are dictating into go to the provider you choose.
+
+Librewispr is free but not open source. Releases are signed with an Apple Developer ID and notarized by Apple.
+
+## Models
+
+| Model | Languages | Dictation time | Word errors | Memory |
+|---|--:|--:|--:|--:|
+| **Parakeet Ultra** (default) | 25 | 55 ms | 5.3% | 3.6 GB |
+| **Parakeet Ultra Compact** | 25 | 149 ms | 5.6% | 1.4 GB |
+| **Cohere Transcribe 2.0** | 14 | 116 ms | 4.2% | 2.7 GB |
+| **Whisper Large V3 Turbo** | 99 | 526 ms | 6.2% | 1.8 GB |
+| **Whisper Small** | 99 | 186 ms | 11.5% | 0.8 GB |
+
+Measured on an M4 Max. On a Mac with less than 16 GB of memory, the app recommends the compact model.
 
 ## Install
 
-1. Download the latest `.dmg` from [**Releases**](https://github.com/librewispr/releases/releases/latest)
-2. Open the DMG and drag **Librewispr** to Applications
-3. Launch, pick a speech model, and start dictating
+Download the `.dmg` from the [latest release](https://github.com/librewispr/releases/releases/latest) and drag Librewispr to Applications. The first launch asks for macOS permissions and downloads a model. Updates install from Settings.
 
-> Requires **macOS 14 Sonoma** or later on **Apple Silicon**.
-
+Found a problem? [Open an issue](https://github.com/librewispr/releases/issues).
